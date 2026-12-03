@@ -1,0 +1,36 @@
+/* C:/Users/HP/.gemini/antigravity/scratch/ai-smart-attendance/src/components/Layout.module.css */
+
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  position: relative;
+}
+
+.mainContainer {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0; /* Prevents layout breakouts */
+  margin-left: 280px; /* Width of the desktop sidebar */
+  transition: var(--transition-smooth);
+}
+
+.content {
+  padding: 40px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+/* Responsive Rules */
+@media (max-width: 1024px) {
+  .mainContainer {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,47 @@
+/* C:/Users/HP/.gemini/antigravity/scratch/ai-smart-attendance/src/components/Avatar.module.css */
+
+.avatarContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  color: #ffffff;
+  user-select: none;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  overflow: hidden;
+  flex-shrink: 0;
+  transition: var(--transition-fast);
+}
+
+.avatarImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Size Variants */
+.sm {
+  width: 36px;
+  height: 36px;
+  font-size: 0.8rem;
+}
+
+.md {
+  width: 44px;
+  height: 44px;
+  font-size: 1rem;
+}
+
+.lg {
+  width: 56px;
+  height: 56px;
+  font-size: 1.25rem;
+}
+
+.xl {
+  width: 90px;
+  height: 90px;
+  font-size: 2rem;
+}
